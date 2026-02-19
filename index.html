@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Afrah Electronic - Full Professional Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">Afrah Electronic</div>
+    <nav id="navMenu">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <div class="dropdown">
+        <a href="#products">Products ▾</a>
+        <div class="dropdown-content">
+          <a href="#electronics">Electronics</a>
+          <a href="#home-electricity">Korontada Guryaha</a>
+        </div>
+      </div>
+      <a href="#contact">Contact</a>
+      <a href="#support">Support</a>
+      <a href="#dashboard">Admin</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Afrah Electronic</h1>
+      <p>Mobile Phones, Accessories, Electronics, Home Electricity & More!</p>
+      <a href="#products" class="btn">Daawo Alaabta</a>
+    </div>
+    <div class="hero-img">
+      <img src="hero.jpg" alt="Afrah Electronic Hero">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section light">
+    <div class="section-content">
+      <div class="text">
+        <h2>Nagu Saabsan</h2>
+        <p>Afrah Electronic waa dukaan bixiya qalab electronic oo casri ah, mobile, accessories, koronto guri, network devices iyo electronics kale.</p>
+      </div>
+      <div class="image">
+        <img src="about.jpg" alt="About Afrah Electronic">
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section">
+    <h2>Products / Alaabta</h2>
+    <h3 id="electronics">Electronics</h3>
+    <div class="grid" id="productGrid"></div>
+    <h3 id="home-electricity">Korontada Guryaha</h3>
+    <div class="grid" id="electricityGrid"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section light">
+    <h2>Contact</h2>
+    <div class="contact-content">
+      <div class="contact-info">
+        <p>📞 Phone: +252 619459176</p>
+        <p>📞 Phone: +252 688882888</p>
+        <p>📧 Email: cwahaab1@gmail.com</p>
+        <p>📍 Location: Magaaladaada</p>
+      </div>
+    </div>
+
+    <!-- Fariin / Dalab Form -->
+    <div class="order-form">
+      <h3>Dir Dalab / Fariin</h3>
+      <form id="messageForm">
+        <input type="text" name="user_name" placeholder="Magacaaga" required>
+        <input type="email" name="user_email" placeholder="Email-kaaga" required>
+        <textarea name="message" placeholder="Qor dalabkaaga ama fariinta..." required></textarea>
+        <button type="submit">Dir Dalab</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section id="support" class="section light">
+    <h2>Support</h2>
+    <div class="support-content">
+      <img src="support.jpg" alt="Support Image" class="support-img">
+      <p>Haddii aad u baahan tahay caawimaad, dalab, ama macluumaad, nala soo xiriir.</p>
+      <button onclick="alert('Waxaad helaysaa caawimaad hadda!')">Hel Caawimaad</button>
+    </div>
+  </section>
+
+  <!-- ADS -->
+  <section id="ads" class="section light">
+    <h2>Xayeysiin</h2>
+    <div class="grid" id="adsGrid"></div>
+  </section>
+
+  <!-- ADMIN DASHBOARD -->
+  <section id="dashboard" class="section">
+    <h2>Admin Dashboard</h2>
+
+    <h3>Ku dar Alaabta Cusub</h3>
+    <form id="productForm">
+      <input type="text" placeholder="Magaca Alaabta" required>
+      <input type="number" placeholder="Qiimaha Alaabta" required>
+      <input type="text" placeholder="Sawirka (filename)" required>
+      <select id="productCategory">
+        <option value="electronics">Electronics</option>
+        <option value="electricity">Korontada Guryaha</option>
+      </select>
+      <button type="submit">Ku dar Alaab</button>
+    </form>
+
+    <h3>Users</h3>
+    <ul id="userList"></ul>
+    <form id="userForm">
+      <input type="text" placeholder="Magaca User" required>
+      <input type="email" placeholder="Email-ka User" required>
+      <button type="submit">Ku dar User</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Afrah Electronic — All Rights Reserved</p>
+  </footer>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
